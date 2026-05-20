@@ -1,0 +1,6 @@
+{
+  "name": "Product Photo Editor",
+  "description": "An AI-powered app to remove backgrounds and clean up product photos using text instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
